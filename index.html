@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Muhammad Baseer Khan - aspiring Front-End Developer from Peshawar, Pakistan. HTML and CSS projects, skills and contact details."
+    />
+    <title>Muhammad Baseer Khan | Portfolio</title>
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- Marks that JavaScript is available (used for scroll animations) -->
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <!-- SCROLL PROGRESS BAR -->
+    <div class="progress"></div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-content">
+        <a href="#home" class="logo">CODE<span>WITH</span>BASEER.</a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div>
+          <div class="tag">HELLO, I'M MUHAMMAD BASEER KHAN</div>
+
+          <h1>
+            Creative Mind.
+            <span>Future Developer.</span>
+          </h1>
+
+          <p>
+            I'm an aspiring Front-End Developer learning to transform creative
+            ideas into clean, modern and responsive websites using HTML and CSS.
+          </p>
+
+          <div class="buttons">
+            <a href="#projects" class="btn btn-primary">Explore My Work</a>
+            <a href="#contact" class="btn btn-outline">Hire Me</a>
+          </div>
+
+          <div class="social-links">
+            <a
+              href="https://github.com/baseer777"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub</a
+            >
+            <a
+              href="https://www.linkedin.com/in/muhammad-baseer-222869287/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn</a
+            >
+            <a
+              href="https://www.facebook.com/share/19RYrJidHu/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Facebook</a
+            >
+          </div>
+        </div>
+
+        <div class="photo-area">
+          <div class="photo-frame">
+            <!-- Put your photo inside the "images" folder and name it baseer.jpg
+                 (until then this frame stays empty) -->
+            <img
+              src="images/baseer.jpg"
+              alt="Muhammad Baseer Khan"
+              onerror="this.style.display = 'none'"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-title reveal">
+          <span>ABOUT ME</span>
+          <h2>More Than Just A Learner</h2>
+          <p>Learning today, building better things tomorrow.</p>
+        </div>
+
+        <div class="about-grid reveal">
+          <div class="about-box">
+            <h3>Who Am I?</h3>
+
+            <p>
+              My name is Muhammad Baseer Khan. I'm learning Front-End Web
+              Development and enjoy creating attractive website designs.
+            </p>
+
+            <p>
+              I believe in continuous learning, practical work and improving my
+              skills with every new project.
+            </p>
+          </div>
+
+          <div class="about-info">
+            <div class="info-card">
+              <h3>HTML5</h3>
+              <p>Website Structure</p>
+            </div>
+
+            <div class="info-card">
+              <h3>CSS3</h3>
+              <p>Website Styling</p>
+            </div>
+
+            <div class="info-card">
+              <h3>4</h3>
+              <p>Practice Projects</p>
+            </div>
+
+            <div class="info-card">
+              <h3>2026</h3>
+              <p>Learning Journey</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="location-line reveal">
+          <strong>Location:</strong> Peshawar, Pakistan
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-title reveal">
+          <span>SKILLS</span>
+          <h2>My Skills &amp; Tools</h2>
+        </div>
+
+        <div class="skills-container reveal">
+          <div class="skill-card">
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML5</h3>
+          </div>
+
+          <div class="skill-card">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h3>CSS3</h3>
+          </div>
+
+          <div class="skill-card">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <h3>CSS Animation</h3>
+          </div>
+
+          <div class="skill-card">
+            <i class="fa-brands fa-git-alt"></i>
+            <h3>Git</h3>
+          </div>
+
+          <div class="skill-card">
+            <i class="fa-brands fa-github"></i>
+            <h3>GitHub</h3>
+          </div>
+
+          <div class="skill-card">
+            <i class="fa-brands fa-figma"></i>
+            <h3>Figma</h3>
+          </div>
+
+          <div class="skill-card">
+            <i class="fa-brands fa-bootstrap"></i>
+            <h3>Bootstrap</h3>
+          </div>
+
+          <div class="skill-card">
+            <i class="fa-solid fa-film"></i>
+            <h3>Animate.css</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-title reveal">
+          <span>EXPERIENCE</span>
+          <h2>My Development Experience</h2>
+          <p>
+            Currently learning and gaining practical experience through
+            projects.
+          </p>
+        </div>
+
+        <div class="about-box experience-box reveal">
+          <h3>Front-End Development Learner</h3>
+          <p class="experience-date">2026 – Present</p>
+
+          <p>
+            Learning HTML and CSS through a Web Development course and building
+            practice websites to improve my front-end skills.
+          </p>
+
+          <p>
+            <strong>Focus:</strong> HTML, CSS, responsive layouts and practical
+            projects.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section journey-section" id="education">
+      <div class="container">
+        <div class="section-title reveal">
+          <span>EDUCATION</span>
+          <h2>My Education</h2>
+          <p>My academic background and current learning.</p>
+        </div>
+
+        <div class="journey-box reveal">
+          <div class="journey-item">
+            <h3>Associate Degree Program (ADP) – Political Science</h3>
+            <p>Academic qualification</p>
+          </div>
+
+          <div class="journey-item">
+            <h3>Web Development Course</h3>
+            <p>Currently learning Front-End Web Development, HTML and CSS.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-title reveal">
+          <span>MY WORK</span>
+          <h2>Featured Projects</h2>
+          <p>Some of my learning and practice projects.</p>
+        </div>
+
+        <!--
+          TODO: replace each "View on GitHub" link with the GitHub repository of that project.
+          When a project is online (GitHub Pages), add a "Live Demo" link like this:
+          <a href="YOUR-LIVE-LINK" target="_blank" rel="noopener noreferrer">Live Demo</a>
+        -->
+        <div class="projects-grid reveal">
+          <div class="project-card">
+            <div class="project-number">PROJECT 01</div>
+            <h3>FoodWagon</h3>
+            <p>
+              A food delivery landing page with attractive sections and a
+              responsive layout.
+            </p>
+            <span>HTML &amp; CSS</span>
+            <div class="project-links">
+              <a
+                href="https://baseer777.github.io/food-website/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Live Demo</a
+              >
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-number">PROJECT 02</div>
+            <h3>TechZone Store</h3>
+            <p>
+              An electronics store design featuring product cards, prices and
+              modern styling.
+            </p>
+            <span>HTML &amp; CSS</span>
+            <div class="project-links">
+              <a
+                href="https://baseer777.github.io/Tech-zone-website/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Live Demo</a
+              >
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-number">PROJECT 03</div>
+            <h3>Baseer Designing</h3>
+            <p>
+              A design-focused website with clean layouts and creative styling.
+            </p>
+            <span>HTML &amp; CSS</span>
+            <div class="project-links">
+              <a
+                href="https://baseer777.github.io/Baseer-designing/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Live Demo</a
+              >
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-number">PROJECT 04</div>
+            <h3>Personal Portfolio</h3>
+            <p>
+              A personal website showcasing my introduction, skills, projects
+              and contact information.
+            </p>
+            <span>HTML &amp; CSS</span>
+            <div class="project-links">
+              <a
+                href="https://github.com/baseer777"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Live Demo</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section journey-section" id="journey">
+      <div class="container">
+        <div class="section-title reveal">
+          <span>MY JOURNEY</span>
+          <h2>Learning Step By Step</h2>
+          <p>Every new skill takes me closer to my goals.</p>
+        </div>
+
+        <div class="journey-box reveal">
+          <div class="journey-item">
+            <h3>Started Web Development</h3>
+            <p>Started learning the basics of website development.</p>
+          </div>
+
+          <div class="journey-item">
+            <h3>HTML &amp; CSS</h3>
+            <p>Practicing website structure, styling and layouts.</p>
+          </div>
+
+          <div class="journey-item">
+            <h3>Building Projects</h3>
+            <p>Creating practical projects to improve my skills.</p>
+          </div>
+
+          <div class="journey-item">
+            <h3>Future Goals</h3>
+            <p>
+              Keep learning, improve my work and become a professional
+              developer.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-title reveal">
+          <span>HAVE QUESTIONS?</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <details>
+            <summary>Who is Muhammad Baseer Khan?</summary>
+            <p>
+              I'm an aspiring Front-End Developer learning to build modern
+              websites.
+            </p>
+          </details>
+
+          <details>
+            <summary>Which technologies do you use?</summary>
+            <p>I'm currently learning and practicing HTML and CSS.</p>
+          </details>
+
+          <details>
+            <summary>What kind of projects do you build?</summary>
+            <p>
+              I practice landing pages, portfolio websites and website layouts.
+            </p>
+          </details>
+
+          <details>
+            <summary>How can I contact you?</summary>
+            <p>You can contact me through email or WhatsApp.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / HIRE ME -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="tag">LET'S WORK TOGETHER</div>
+
+          <h2>Want To Work With Me?</h2>
+
+          <p>
+            Have a project or opportunity? Get in touch with me through email or
+            WhatsApp.
+          </p>
+
+          <div class="buttons center-buttons">
+            <a
+              href="mailto:muhammadbaseer14@gmail.com?subject=Hiring%20Inquiry"
+              class="btn btn-primary"
+              >Hire Me - Email</a
+            >
+
+            <a
+              href="https://wa.me/923171103663"
+              class="btn btn-outline"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Hire Me - WhatsApp</a
+            >
+          </div>
+
+          <div class="contact-details">
+            <span><strong>City:</strong> Peshawar, Pakistan</span>
+            <a href="mailto:muhammadbaseer14@gmail.com"
+              >muhammadbaseer14@gmail.com</a
+            >
+            <a
+              href="https://wa.me/923171103663"
+              target="_blank"
+              rel="noopener noreferrer"
+              >03171103663</a
+            >
+          </div>
+
+          <div class="social-icons">
+            <a
+              href="https://www.facebook.com/share/19RYrJidHu/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+            >
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/muhammad-baseer-222869287/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+            >
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+
+            <a
+              href="https://github.com/baseer777"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+            >
+              <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a
+              href="https://wa.me/923171103663"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp"
+            >
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>
+        Designed with care by <span>Muhammad Baseer Khan</span> | Code with
+        Baseer
+      </p>
+      <p>© 2026 All Rights Reserved.</p>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <a href="#home" class="to-top" id="to-top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <script>
+      // Mobile menu
+      const toggle = document.getElementById("nav-toggle");
+      const links = document.getElementById("nav-links");
+
+      toggle.addEventListener("click", () => {
+        const open = links.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", open);
+      });
+
+      links.querySelectorAll("a").forEach((a) =>
+        a.addEventListener("click", () => {
+          links.classList.remove("open");
+          toggle.setAttribute("aria-expanded", "false");
+        }),
+      );
+
+      // Scroll reveal
+      const io = new IntersectionObserver(
+        (entries) =>
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("show");
+              io.unobserve(e.target);
+            }
+          }),
+        { threshold: 0.12 },
+      );
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+      // Back to top button
+      const toTop = document.getElementById("to-top");
+      window.addEventListener("scroll", () => {
+        toTop.classList.toggle("visible", window.scrollY > 500);
+      });
+    </script>
+  </body>
+</html>
